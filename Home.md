@@ -1,1 +1,1 @@
-Veebileht [irisveeb.me](https://irisveeb.me/) tellijaks on harrastuskunstnik Rustam Badin. Veebilehe eesmärk on tutvustada kunstniku loomingut.Veebilehte tehes lähtusime rohkem kunstniku soovidest ja vähem pöörasime tähelepanu ülesandes nõutud elementidele.
+Veebileht [irisveeb.me](https://irisveeb.me/) tellijaks on harrastuskunstnik Rustam Badin. Eesmärk on tutvustada kunstniku loomingut. Veebisaiti tehes lähtusime rohkem kunstniku soovidest ja vähem pöörasime tähelepanu ülesandes nõutud elementidele.
